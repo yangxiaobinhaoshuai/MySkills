@@ -1,0 +1,4 @@
+interface:
+  display_name: "Post-training 研究陪练"
+  short_description: "从实验和论文出发，用短练习理解后训练机制，持续积累第一篇论文的证据"
+  default_prompt: "用 $posttrain 接着上次的研究问题，今天只有十分钟。"
