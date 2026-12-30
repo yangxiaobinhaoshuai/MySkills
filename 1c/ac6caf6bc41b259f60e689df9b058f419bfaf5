@@ -1,0 +1,29 @@
+README.md
+  s_6625b1b9c9b306::t_3151f7b8d92159 7-8,27-47
+posttrain/SKILL.md
+  s_6625b1b9c9b306::t_83f614a4d270b9 1-31
+posttrain/agents/openai.yaml
+  s_6625b1b9c9b306::t_62e62d59d08bed 1-4
+posttrain/references/practice.md
+  s_6625b1b9c9b306::t_534b29763d9d77 1-30
+posttrain/references/research.md
+  s_6625b1b9c9b306::t_fce2183d08ef1a 1-18
+posttrain/scripts/lab.py
+  s_6625b1b9c9b306::t_1be13495efd5ec 1-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1cac6caf6bc41b259f60e689df9b058f419bfaf5",
+  "prompts": {},
+  "sessions": {
+    "s_6625b1b9c9b306": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c120-b5bc-7bb3-879e-09b6f786bdad",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yangxiaobin01 <yangxiaobin01@zuoyebang.com>"
+    }
+  }
+}
