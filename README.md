@@ -44,4 +44,10 @@ uv pip install --python ~/posttrain-lab/.venv/bin/python torch
 ~/posttrain-lab/.venv/bin/python posttrain/scripts/lab.py zero
 ```
 
-个人学习记录和实验数据保存在各台电脑的 `~/posttrain-lab/`，不随本仓库同步。
+## 接续学习
+
+[任务清单](posttrain/learning/TASKS.md)记录未完成的练习和复测条件。[当前进度](posttrain/learning/CURRENT.md)指向下一题。用 `$posttrain 继续` 接续，或用 `$posttrain 考我` 做一次变式练习。
+
+换设备时在仓库根目录执行 `git pull --ff-only`。首次安装请使用上面的软链接，避免复制出独立的记录副本。结束时可说“保存进度并同步到 GitHub”。本地记录不会自动推送。
+
+本仓库公开，posttrain/learning/ 包含个人学习资料、作答摘要、论文笔记和小实验。虚拟环境留在 ~/posttrain-lab/。请勿提交密钥、私密材料、模型和原始日志。其他使用者请指定自己的学习目录。

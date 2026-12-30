@@ -1,0 +1,13 @@
+# 默认只跟踪学习文本和小实验源码
+*
+!/.gitignore
+!/*.md
+!/requirements.txt
+!/sessions/
+!/sessions/*.md
+!/papers/
+!/papers/*.md
+!/experiments/
+!/experiments/*/
+!/experiments/*/*.py
+!/experiments/*/*.md

@@ -1,12 +1,12 @@
 # 从排查训练现象开始
 
-用学习目录的 .venv/bin/python 运行 Skill 目录下 scripts/lab.py，传 zero、ce 或 mask。默认命令如下。
+用 ~/posttrain-lab/.venv/bin/python 运行 Skill 目录下 scripts/lab.py，传 zero、ce 或 mask。默认命令如下。
 
 ```sh
 ~/posttrain-lab/.venv/bin/python "${CODEX_HOME:-$HOME/.codex}/skills/posttrain/scripts/lab.py" zero
 ```
 
-三个实验使用 CPU 和合成数据。若环境缺失，先找已有 torch 解释器，或在学习目录建隔离环境并安装 torch（仅需 PyTorch 和标准库）。无法运行时明确标为手算推演。允许用户自己动手时先复制到实验目录，保持原版可比较。
+三个实验使用 CPU 和合成数据。若环境缺失，先找已有 torch 解释器，或在 ~/posttrain-lab/ 建隔离环境并安装 torch（仅需 PyTorch 和标准库）。无法运行时明确标为手算推演。允许用户自己动手时先复制到实验目录，保持原版可比较。
 
 ## zero · 看到策略损失为零，要停训练吗？
 
