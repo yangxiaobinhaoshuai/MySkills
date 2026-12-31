@@ -51,3 +51,9 @@ uv pip install --python ~/posttrain-lab/.venv/bin/python torch
 换设备时在仓库根目录执行 `git pull --ff-only`。首次安装请使用上面的软链接，避免复制出独立的记录副本。结束时可说“保存进度并同步到 GitHub”。本地记录不会自动推送。
 
 本仓库公开，posttrain/learning/ 包含个人学习资料、作答摘要、论文笔记和小实验。虚拟环境留在 ~/posttrain-lab/。请勿提交密钥、私密材料、模型和原始日志。其他使用者请指定自己的学习目录。
+
+### posttrain 跨设备学习
+
+已安装旧版的另一台电脑需要先在干净的 MySkills 仓库执行一次 `git pull --ff-only`，确认 Skill 软链接指向该仓库，并能用 Git 访问 origin/main。之后每次实际调用 `$posttrain` 开始时检查远端，写入后由助手审核并提交脱敏笔记。公开范围包括学习进度、教法观察、按日摘要和论文笔记。实验目录需单独确认。可说“本次离线”跳过同步。没有后台同步，切换电脑前留意远端确认。分叉时先核对两端记录。
+
+`python3 posttrain/scripts/review.py` 可只读查看复测候选。复测依据独立作答、实验和迁移证据，按学习日计算。详见 [教学规则](posttrain/references/adapt.md)。
