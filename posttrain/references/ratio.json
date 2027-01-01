@@ -1,0 +1,18 @@
+{
+  "title": "Policy Ratio · 同一个 token 的概率变了多少？",
+  "source": "DeepSeekMath v2 · §4.1.1 · 比值项",
+  "sections": [
+    {
+      "heading": "固定问题和已生成的前缀",
+      "tex": "r_t = \\frac{\\color{#08776c}{\\pi_\\theta(o_t \\mid q,o_{<t})}}{\\color{#a34f20}{\\pi_{\\theta_{\\mathrm{old}}}(o_t \\mid q,o_{<t})}}",
+      "note": "绿色分子是当前概率，棕色分母是采样那一刻的概率。复用同一批样本时，分母保持不变。",
+      "code": "ratio = (current_logp - sampled_logp).exp()"
+    },
+    {
+      "heading": "回到上次的单 token 实验",
+      "tex": "\\frac{0.525}{0.500} = 1.05",
+      "note": "生成概率从 50% 升到约 52.5%，增加 2.5 个百分点，相对提高约 5%。下面是手算示意。"
+    }
+  ],
+  "ratio_demo": true
+}

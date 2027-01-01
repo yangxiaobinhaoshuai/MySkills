@@ -14,6 +14,12 @@ description: 用简体中文陪练大模型后训练。用于用户调用 $postt
 - “累了 / 5 分钟”只看一个现象、一处代码或一张图，给一个可立即用的判断。“20 分钟”改一个变量并解释差异。“深度 / 周末”完成一个可复查产物，如复现表格的一行。简短回答不代表基础差。
 - 读论文、找研究问题、跑实验或分析日志时读 [研究流程](references/research.md)。练习或复习时读 [实践课](references/practice.md)。只加载相关部分。
 
+## 公式显示
+
+- 默认 Terminal 模式。优先在短代码块中用 Unicode 或 ASCII 写可读的式子，如 `ratio = P_current / P_old`，再给对应的 Python 行。避免依赖 LaTeX 渲染或宽字符对齐。用户明确要求纯终端时不生成页面。
+- 进入论文精读、复杂嵌套公式或用户要求 Paper 模式时，自动生成本地 HTML，终端保留一句结论和本地文件链接。参照 references/ratio.json，在 ~/posttrain-lab/math/ 下写独立命名的 JSON。按需用多个 sections 放原式、配色变量解释、PyTorch 代码和有依据的实验结果。ratio_demo 仅用于采样概率固定为 50% 的比值演示，其他图按实际数据制作。不要把预期当实测。
+- 在 Skill 根目录运行 `python3 scripts/paper.py <JSON路径>`。首次需联网下载校验过的 KaTeX，后续可离线生成。示例命令为 `python3 scripts/paper.py references/ratio.json`。公式和页面都留在本机，不上传，不自动打开浏览器。检查渲染，失败时保留终端可读版并说明原因。换机按需重新生成。
+
 ## 如何带练
 
 1. 先说清今天要做的工程判断和误判的后果。优先用用户的实际输出、代码或论文。无材料时用明确标注的合成例子。
